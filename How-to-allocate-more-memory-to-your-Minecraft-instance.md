@@ -19,5 +19,5 @@
 4. Click on the More Options text.<br>
    ![image](https://github.com/user-attachments/assets/594fa02d-1b20-4343-b737-73a0407282f9)
 
-5. Change the number after the argument `-Xmx` to allocate more RAM. (i.e. `-Xmx1G` = 1GB of RAM, `-Xmx6G` = 6GB of RAM etc.)
+5. Change the number after the argument `-Xmx` to allocate more RAM. (i.e. `-Xmx1G` = 1GB of RAM, `-Xmx6G` = 6GB of RAM etc.)<br>
 ![image](https://github.com/user-attachments/assets/ab087670-5c4f-43ed-a3b8-689ef98021eb)
